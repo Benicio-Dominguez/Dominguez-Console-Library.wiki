@@ -1,0 +1,3 @@
+¡Bienvenido a la wiki de la Librería de Consola Dominguez!
+La función principal de esta librería es darle al programador la capacidad de crear ventanas y menúes interactivos para la consola de windows en c++ con pocas líneas de código.
+Además contiene funciones para leer el teclado de manera asíncronica, desplazar el cursor de escritura de la consola, imprimir texto de colores, dibujar caracteres especiales y con acentos sin problemas.
