@@ -20,10 +20,11 @@ Eso nos abrirá un nuevo menú. Allí agregaremos un elemento a la lista, y escr
 
 ## Ejemplo de código
 A continuación se adjunta un ejemplo de código y el resultado que genera. Es importante para que los caracteres se muestren correctamente que el formato del archivo de código fuente sea OEM858. En Visual Studio podemos abrir un archivo de código fuente con la página de códigos que queramos haciendo *Click Derecho > Abrir con... > Editor de código fuente de C++ (con codificación)* y eligiendo OEM858 de la lista que aparece.
+
 ### Código
 ```
 #include <iostream>
-#include <dominguezcnsl.h>
+#include <dominguezcnsl.h> //Cambiar por "#include "dominguezcnsl.h" si incluimos la librería con el primer método.
 using namespace std;
 
 
