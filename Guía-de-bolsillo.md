@@ -7,6 +7,11 @@ El otro método es el "más profesional" y funciona en Visual Studio y en los ID
 
 ![](https://lh4.googleusercontent.com/2vaL2HZn5nPg8QezIsFk9WTpoc1LVLKTdBoe3NM5ztSOaUMnCJ_m4RIu6FdTf-A-kBQWY6d-Zmp0t6E0PtHp=w1360-h653)
 
-Una vez allí, vamos a *Propiedades de configuración > C/C++ > General"* y donde dice "directorios de inclusión adicionales" vamos a hacer *Click Derecho > Editar*. 
+Cuando se abra, nos aseguraremos que el menú desplegable "Configuración" (Arriba a la izquierda) esté en "Todas las config.".
+Después, vamos a *Propiedades de configuración > C/C++ > General"* y donde dice "directorios de inclusión adicionales" vamos a hacer *Click Derecho > Editar*. 
 
-![](https://lh3.google.com/u/0/d/1DsgPrNLCwx-UvYdih6yOrEF_WVHGjakX=w1360-h653-iv1)
+![](https://lh3.googleusercontent.com/fife/AAWUweWbuK0Cn0HUz9mA3D__No3eA6tMRi8W4sQf7jp9D-2wy-_S8eMPxfabj_JgS3dOSB-Z3XBawHp2MnrAE1hfFSitsT5XqeZKZplek1XYisqIUQtW7gY-q4qq6B5mVPmgNChHe7AmcwPiNLfG84Mc0UUTxJ0AxQrEFwJoX4bs_d2_G-JiBeqyeZ3Joie__0KBN7K8UqRhh1YOrIh2PsnQ7oLE5X1xk8iGTtMnmEVHtSJyBXRjxMVxhAmFCdK2XQ8Ohr2Cn932UoXHaaLzfEcHC6aLKAnA63KnUdEWrIpPlN6Bf3z9S6rOtVwZCL59UEsT_L28CHImgQeCluamRtYlcbFQ1cD39Y32PiFBZXVW0CErV4ej7oTaCv1fT2bgTskfnCbuV6IGEVVHbJgrQ7BNKJolvxwJPbiliUUp0VF7i-pbu6Uo1ZzcPoKAZAG4B9Ap0BEjfOOKWbmeriP5L1vFGcwozXhwZ7Ram86XpTzwJjlM0h_MJCAlt9cOoqOJvUhuV6IIIbqo3QbD57N-as1vtH6XtM3pDaAOZQSP-r5m4tiMzvXTxa9HLrcvXz9uT0UQodi-21L6URGS0469xlLsKQJ8R4LG8yRSFNCa4eYtQOJn0egck6oUmyHBCNQecaYuj_102EBRZhVieDCL--PItbk93He6JwcoQC6rjZWUpArlGo4i4w_ZH85doR7OuoevufQs3c0o5mXiEHTSj7J_wTbeZGDsd1ojcA=w1360-h653-ft)
+
+Eso nos abrirá un nuevo menú. Allí agregaremos un elemento a la lista, y escribiremos en él el directorio donde colocamos todos los archivos de cabecera.
+
+![](https://lh3.googleusercontent.com/fife/AAWUweXEIPS3AKfTRVezbYKiyKRXL5K8JmLKRw7GTqF_Cukbl7jCfq3D3dMk5yKIb92TOvLE1zFLUob_uE7pRUuV-90JEgLD7sIBhdYBnlxcfrawjRzpbTICmyKpkHV_dr13fhDC0BcBptfsI-fCD8wQabWgEJPHlpX0hYawMB1c25SrKKXGb7wrnwcYwj0qSn5JqwszjJgeHqjKMEarMGy3tOwtknyLnJpVDQ5Wkh6Ja4XxnnwQ0bgfpYV103rRlozYYynnmyNBWGwwPdVjje1thHJkg3jMXcbsaduNKo0VG1qrP4awE1UjTtuID0TLIr0S6nusvIWCu-VHX1n1r6T5iU_xDOo4aMze2xEX66ubh5-rFaYZ4Q0YSEGRQOVwQjHxyVXtAS9pyn2tw8cF-jIoPPhpqVzKiiLXMRC23ZtqfW1vFLSkcrlNRQt6p0XCw3G88TB0U0hxCyE6jwXS6SkNHqoagPMHwf1EvC9HwB3BghMDAMZTI80InCkTKUOKxs91arxaB5z4meKhPoewOwr39qOlmiCHDhlWgndRtHU4ijlHxEBrLeWuwcI1I9S30q0aldx3apw_Fjd2yBVAISglW2Y2uKAR-W3ol1C1Q4zgZHSuQ7St0LOOhBCn_PotykQJDl78F9VZnJS9YH8Z91w51zRGzrjxeJ1yiBvTw_zYMGIn72klRoCp3Yw9shnqPxEaYS5uyHuqhCywoq06ou1Ey1kcUtP-QeeNrw=w1360-h653-ft)
